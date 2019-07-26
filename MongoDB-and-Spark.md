@@ -1,6 +1,10 @@
 ## MongoDB Spark Connector Python Guide
 ### [Reference](https://docs.mongodb.com/spark-connector/current/python-api/)
 
+Download required driver here:
+* [Java Driver](https://github.com/nutthaphon/bigdata/blob/master/spark/spark-2.4.3-bin-hadoop2.7/jars/mongo-java-driver-3.10.2.jar)
+
+* [Spark Connector Driver](https://github.com/nutthaphon/bigdata/blob/master/spark/spark-2.4.3-bin-hadoop2.7/jars/mongo-spark-connector_2.11-2.4.1.jar)
 ***
 
 ### Method A: Use PySpark session
