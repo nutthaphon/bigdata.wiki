@@ -12,7 +12,7 @@ SparkSession available as 'spark'.
 >>> print(datetime.datetime.now())
 2019-07-30 10:08:06.037406
 >>>
->>># จังหวะอ่าน file 195MB จาก Hadoop (ใช้เวลา 34 วินาที)
+>>># Read XML file 195MB in file size from HDFS (Took 34 Seconds)
 >>>
 >>> print(datetime.datetime.now())
 2019-07-30 10:08:26.240646
@@ -23,7 +23,7 @@ SparkSession available as 'spark'.
 >>>
 >>>
 >>>
->>># จังหวะ Save Dataframe ของ file 195MB เข้า MongoDB (ใช้เวลา 50 วินาที)
+>>># Save Dataframe of file into MongoDB (Took 50 seconds)
 >>>
 >>> print(datetime.datetime.now())
 2019-07-30 10:09:23.644726
