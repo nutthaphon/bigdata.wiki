@@ -4,3 +4,7 @@
 
 ![Docker](https://www.docker.com/sites/default/files/d8/styles/role_icon/public/2019-07/horizontal-logo-monochromatic-white.png?itok=SBlK2TGU)
 * [Update images from a running container](https://github.com/nutthaphon/bigdata/wiki/Update-images-from-a-running-container)
+
+![Hadoop](https://hadoop.apache.org/hadoop-logo.jpg)
+* [Recreate Secondary namenode](https://github.com/nutthaphon/bigdata/wiki/Recreate-Secondary-namenode)
+* [HDFS commands](https://github.com/nutthaphon/bigdata/wiki/HDFS-commands)
