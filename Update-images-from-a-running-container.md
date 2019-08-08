@@ -1,5 +1,3 @@
-## Update images from a running container
-
 ### Stop running container 
 ```sh
 cd ~/Docker/bigdata
