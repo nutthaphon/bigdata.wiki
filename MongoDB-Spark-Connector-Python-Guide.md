@@ -1,4 +1,4 @@
-## MongoDB Spark Connector Python Guide
+
 ### [Reference](https://docs.mongodb.com/spark-connector/current/python-api/)
 
 Download required driver here:
