@@ -6,5 +6,6 @@
 * [Update images from a running container](https://github.com/nutthaphon/bigdata/wiki/Update-images-from-a-running-container)
 
 ![Hadoop](https://hadoop.apache.org/hadoop-logo.jpg)
+* [Cluster Setup](https://github.com/nutthaphon/bigdata/wiki/Hadoop-Cluster-Setup)
 * [Recreate Secondary namenode](https://github.com/nutthaphon/bigdata/wiki/Recreate-Secondary-namenode)
 * [HDFS commands](https://github.com/nutthaphon/bigdata/wiki/HDFS-commands)
