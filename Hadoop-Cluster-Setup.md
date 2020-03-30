@@ -102,11 +102,11 @@ etc/hadoop/mapred-site.xml
 |hdfs|$HADOOP_HOME/bin/hdfs namenode -format <cluster_name>|First-time only|
 |hdfs|$HADOOP_HOME/bin/hdfs --daemon start namenode||
 |hdfs|$HADOOP_HOME/bin/hdfs --daemon start datanode||
-|hdfs|$HADOOP_HOME/sbin/start-dfs.sh|Utility script read nodes from worker file|
+|hdfs|$HADOOP_HOME/sbin/start-dfs.sh|Operate all nodes in works file via ssh without passphrase|
 |yarn|$HADOOP_HOME/bin/yarn --daemon start resourcemanager||
 |yarn|$HADOOP_HOME/bin/yarn --daemon start nodemanager||
 |yarn|$HADOOP_HOME/bin/yarn --daemon start proxyserver||
-|yarn|$HADOOP_HOME/sbin/start-yarn.sh||
+|yarn|$HADOOP_HOME/sbin/start-yarn.sh|Operate all nodes in works file via ssh without passphrase|
 |mapred|$HADOOP_HOME/bin/mapred --daemon start historyserver||
 
 ### Hadoop Shutdown
@@ -114,16 +114,20 @@ etc/hadoop/mapred-site.xml
 | ------ | ------ |------ |
 |hdfs|$HADOOP_HOME/bin/hdfs --daemon stop namenode||
 |hdfs|$HADOOP_HOME/bin/hdfs --daemon stop datanode||
-|hdfs|$HADOOP_HOME/sbin/stop-dfs.sh|Utility script read nodes from worker file|
+|hdfs|$HADOOP_HOME/sbin/stop-dfs.sh|Operate all nodes in works file via ssh without passphrase|
 |yarn|$HADOOP_HOME/bin/yarn --daemon stop resourcemanager||
 |yarn|$HADOOP_HOME/bin/yarn --daemon stop nodemanager||
-|yarn|$HADOOP_HOME/sbin/stop-yarn.sh||
+|yarn|$HADOOP_HOME/sbin/stop-yarn.sh|Operate all nodes in works file via ssh without passphrase|
 |yarn|$HADOOP_HOME/bin/yarn stop proxyserver||
 |mapred|$HADOOP_HOME/bin/mapred --daemon stop historyserver||
+
+## Check Hadoop Services
+- /java/bin/jps
 
 ## Web Interfaces
 | Daemon | Web Interface | Notes |
 | ------ | ------ |------ |
-|NameNode|http://nn_host:port|Default HTTP port is 9870.|
-|ResourceManager|http://nn_host:port|Default HTTP port is 8088.|
-|MapReduce JobHistory Server	|http://nn_host:port|Default HTTP port is 19888.|
+|NameNode|http://0.0.0.0:9870|Default HTTP port is 9870.|
+|MapReduce JobHistory Server	|http://0.0.0.0:19888/jobhistory|Default HTTP port is 19888.|
+|Node Manager|http://0.0.0.0:8043/node||
+|ResourceManager|http://0.0.0.0:8088/cluster||
