@@ -106,4 +106,7 @@ Starting hive metastore on port 9083
 ```
 
 
+link
+***
 
+https://cwiki.apache.org/confluence/display/Hive/AdminManual+Configuration
