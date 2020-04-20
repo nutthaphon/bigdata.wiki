@@ -10,3 +10,4 @@
 * [Recreate Secondary namenode](https://github.com/nutthaphon/bigdata/wiki/Recreate-Secondary-namenode)
 * [HDFS commands](https://github.com/nutthaphon/bigdata/wiki/HDFS-commands)
 * [Hive Setup](https://github.com/nutthaphon/bigdata/wiki/Hive-Installation)
+* [HDFS HA](https://github.com/nutthaphon/bigdata/wiki/HDFS-High-Availability)
